@@ -2,15 +2,11 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
-    - name: infely
-      url-base: https://github.com/infely
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: v0.3.0
+      # ZMK main (Zephyr 4.1, LVGL 9), pinned until v0.4.0 is released
+      revision: 08a86e6690e06399334f8f52eca558ff12a09fbd
       import: app/west.yml
-    - name: nice-view-battery
-      remote: infely
-      revision: main
   self:
     path: config
